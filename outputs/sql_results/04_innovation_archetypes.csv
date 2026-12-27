@@ -1,0 +1,8 @@
+country,rd_pct_gdp,unemployment_pct,gdp_per_capita_k_usd,market_archetype
+Switzerland,3.22,4.6,114.8,Tier 1: High-R&D Innovation Hub
+Germany,3.15,3.6,60.5,Tier 1: High-R&D Innovation Hub
+United Kingdom,2.68,4.6,57.6,Tier 1: High-R&D Innovation Hub
+Netherlands,2.27,3.8,73.7,Tier 1: Balanced EU Trade & Tech Hub
+Ireland,1.59,4.6,131.6,Tier 1: High-Output Financial/Tech HQ
+Turkiye,1.42,8.6,18.6,Tier 2: High-Growth Emerging Market
+Luxembourg,1.07,6.4,147.3,Tier 1: High-Output Financial/Tech HQ

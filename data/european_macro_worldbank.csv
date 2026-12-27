@@ -1,0 +1,22 @@
+country,iso3,year,gdp_per_capita_usd,unemployment_pct,cpi_inflation_pct,rd_pct_gdp
+Luxembourg,LUX,2023,133231,5.2,3.7,1.07
+Luxembourg,LUX,2024,137782,5.8,2.6,1.07
+Luxembourg,LUX,2025,147252,6.4,2.3,1.07
+Ireland,IRL,2023,106750,4.3,6.3,1.59
+Ireland,IRL,2024,112720,4.5,2.7,1.59
+Ireland,IRL,2025,131592,4.6,2.2,1.59
+Switzerland,CHE,2023,102897,4.0,2.1,3.22
+Switzerland,CHE,2024,107689,4.2,1.3,3.22
+Switzerland,CHE,2025,114769,4.6,0.2,3.22
+Netherlands,NLD,2023,63516,3.5,3.8,2.27
+Netherlands,NLD,2024,71200,3.7,3.1,2.27
+Netherlands,NLD,2025,73684,3.8,3.2,2.27
+Germany,DEU,2023,52824,3.1,5.9,3.15
+Germany,DEU,2024,56104,3.4,2.3,3.15
+Germany,DEU,2025,60496,3.6,2.2,3.15
+United Kingdom,GBR,2023,48866,4.0,6.8,2.68
+United Kingdom,GBR,2024,53341,4.3,2.8,2.68
+United Kingdom,GBR,2025,57602,4.6,3.9,2.68
+Turkiye,TUR,2023,13110,9.4,53.9,1.42
+Turkiye,TUR,2024,15461,8.7,58.5,1.42
+Turkiye,TUR,2025,18599,8.6,34.9,1.42
